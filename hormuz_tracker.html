@@ -152,7 +152,9 @@
         }, 60000); 
 
         function connectBridge() {
-            const socket = new WebSocket("ws://localhost:8080");
+            // Dynamically connect to the cloud server's secure WebSocket
+            const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const socket = new WebSocket(`${protocol}//${window.location.host}`);
 
             socket.onopen = function() {
                 document.getElementById('status').innerHTML = "Live AIS Stream Active <span class='w-2 h-2 inline-block rounded-full bg-emerald-500 animate-pulse'></span>";
