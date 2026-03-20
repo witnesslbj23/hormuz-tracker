@@ -1,5 +1,12 @@
 {
+  "name": "hormuz-data",
+  "version": "1.0.0",
+  "description": "Live AIS Tracker",
+  "main": "tracker.js",
+  "scripts": {
+    "start": "node tracker.js"
+  },
   "dependencies": {
-    "ws": "^8.19.0"
+    "ws": "^8.16.0"
   }
 }
